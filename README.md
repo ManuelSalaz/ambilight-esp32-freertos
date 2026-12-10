@@ -64,6 +64,19 @@ python3 tools/ddp_test_sender.py ambilight.local --leds 60 --fps 50
 
 Tiene opciones para cambiar el patrón y simular pérdida de paquetes (`--help`).
 
+## Guardar los logs
+
+Para guardar lo que imprime la ESP32 por serial (sirve para las capturas y las gráficas):
+
+```
+python3 tools/serial_logger.py
+```
+
+Busca el puerto solo (en Windows se puede pasar `--port COM5`). Guarda en `logs/`
+un `.log` con todo el texto y un `.csv` con una fila por segundo de telemetría.
+Al cortar con Ctrl+C muestra un resumen: Hz, jitter máximo, WCET, misses y latencias.
+Necesita `pip install pyserial`.
+
 ## Resultados
 
 Con 60 LEDs medimos:

@@ -11,3 +11,5 @@ firmware/sdkconfig
 
 __pycache__/
 .vscode/
+
+logs/
