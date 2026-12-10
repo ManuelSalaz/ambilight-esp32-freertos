@@ -1,0 +1,6 @@
+dependencies:
+  # Driver de tiras WS2812 basado en el periférico RMT (genera los 800 kHz por hardware)
+  espressif/led_strip: "^3.0.0"
+  # mDNS: la ESP32 se anuncia como ambilight.local (no hace falta conocer la IP)
+  espressif/mdns: "*"
+  idf: ">=5.0"

@@ -1,0 +1,53 @@
+menu "RT Ambilight (Proyecto Final RTS)"
+
+    config RT_WIFI_SSID
+        string "Wi-Fi SSID"
+        default "mi_red"
+
+    config RT_WIFI_PASSWORD
+        string "Wi-Fi password"
+        default "mi_clave"
+
+    config RT_HOSTNAME
+        string "Nombre mDNS (se accede como <nombre>.local)"
+        default "ambilight"
+
+    config RT_NUM_LEDS
+        int "Máximo de LEDs soportados (el número real lo detecta de HyperHDR)"
+        range 1 600
+        default 300
+
+    config RT_LED_GPIO
+        int "GPIO de datos de la tira WS2812"
+        default 21
+
+    config RT_BUTTON_GPIO
+        int "GPIO del pulsador (activo en bajo, pull-up interno)"
+        default 0
+
+    config RT_DDP_PORT
+        int "Puerto UDP DDP (HyperHDR usa 4048)"
+        default 4048
+
+    config RT_REFRESH_PERIOD_MS
+        int "Periodo de la tarea de refresco de LEDs (ms)"
+        default 20
+
+    config RT_TELEMETRY_PERIOD_MS
+        int "Periodo de la tarea de telemetría (ms)"
+        default 1000
+
+    config RT_UDP_TIMEOUT_MS
+        int "Timeout sin paquetes UDP para pasar a modo espera (ms)"
+        default 2000
+
+    config RT_MAX_BRIGHTNESS
+        int "Brillo máximo (%) para limitar la corriente de la tira"
+        range 1 100
+        default 60
+
+    config RT_BUTTON_DEBOUNCE_MS
+        int "Antirrebote del pulsador (ms)"
+        default 200
+
+endmenu

@@ -1,0 +1,13 @@
+# build de ESP-IDF
+firmware/build/
+firmware/managed_components/
+firmware/sdkconfig.old
+
+# sdkconfig tiene la clave del wifi, no se sube
+firmware/sdkconfig
+
+# pdfs del curso
+*.pdf
+
+__pycache__/
+.vscode/

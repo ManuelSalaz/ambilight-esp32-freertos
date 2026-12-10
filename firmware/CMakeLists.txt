@@ -1,0 +1,5 @@
+# Proyecto Final - Sistemas de Tiempo Real 2026-2 (UdeA)
+# Ambilight inalámbrico en tiempo real: ESP32 + FreeRTOS (ESP-IDF) + WS2812, alimentado por HyperHDR (DDP)
+cmake_minimum_required(VERSION 3.16)
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+project(rt_ambilight)
